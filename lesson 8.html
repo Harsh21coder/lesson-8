@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+
+        #grad1 {
+
+            height: 594px;
+            background-image: linear-gradient(to top right , blue , green , orange );
+        }
+
+
+        .animation {
+            height: 459px;
+            width: 458px;
+            animation-name: harsh;
+            animation-duration: 6s;
+            animation-iteration-count: infinite;
+        }
+
+
+        @keyframes harsh {
+
+            0% {
+                background-color: black;
+            }
+
+            25% { 
+                background-color: gold;
+            }
+
+            50% {
+                background-color: green;
+            }
+
+            75%{
+            background-color: red;
+            }
+
+            100%{
+                background-color: blue;
+            }
+
+
+
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div id="grad1">
+        Welcome to Codingal
+    </div>
+
+    <div class="animation">
+        Hello
+    </div>
+</body>
+
+
+</html>
